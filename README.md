@@ -71,11 +71,11 @@ curl -s $URL -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/jso
 若要限制來源，填入完整 origin（含 scheme、不含路徑、不可只寫網域），可用 `*` 萬用字元：
 
 ```
-ALLOWED_ORIGINS=https://chizk-gpt.hf.space
-ALLOWED_ORIGINS=https://*.hf.space,https://app.example.com
+ALLOWED_ORIGINS=https://yourmain.com
+ALLOWED_ORIGINS=https://*.youdomain.com,https://app.example.com
 ```
 
-注意：正確寫法是 `https://*.hf.space`，不是 `*.hf.space`，也不是 `hf.space`。
+注意：正確寫法是 `https://*.yourdomain.com`，不是 `*.yourdomain.com`，也不是 `yourdomain.com'。
 
 若在白名單中卻仍被擋，代表 `Origin` 與設定值不一致（`http` vs `https`、含尾斜線、
 或子網域不符）。前端若同時送 `Authorization` 標頭，瀏覽器會先發 `OPTIONS` 預檢，
